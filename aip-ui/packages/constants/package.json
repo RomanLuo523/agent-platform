@@ -1,0 +1,21 @@
+{
+  "name": "@vben/constants",
+  "version": "5.7.0",
+  "repository": {
+    "directory": "packages/constants"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "@vben-core/shared": "workspace:*"
+  }
+}

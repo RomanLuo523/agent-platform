@@ -1,0 +1,36 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: aip-media-server
+  datasource:
+    url: jdbc:mysql://localhost:3306/agent-platform?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: 123456
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 100MB
+
+agent-platform:
+  storage:
+    # 与主服务一致的 OSS 配置（K8s 环境按集群覆盖）
+    type: s3
+    s3:
+      end-point: http://localhost:9000
+      access-key: minioadmin
+      secret-key: minioadmin
+      bucket-name: agent-platform
+      region: us-east-1
+      auto-create-bucket: true
+      path-style-access-enabled: true
+      public-base-url: http://localhost:9000
+  rembg:
+    # rembg 独立容器/K8s Service 地址
+    url: http://localhost:7500/
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true

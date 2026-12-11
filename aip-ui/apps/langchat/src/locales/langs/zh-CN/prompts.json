@@ -1,0 +1,38 @@
+{
+  "list": {
+    "title": "提示词",
+    "description": "提示词库：各输入提示词的地方可选用复用，支持 LLM 优化",
+    "searchPlaceholder": "搜索提示词",
+    "create": "新建提示词",
+    "empty": "还没有提示词，点击右上角创建"
+  },
+  "form": {
+    "name": "名称",
+    "description": "说明",
+    "content": "提示词内容",
+    "contentPlaceholder": "输入提示词，或点击右上角「优化」让 AI 帮你改写",
+    "optimize": "AI 优化",
+    "createTitle": "新建提示词",
+    "editTitle": "编辑提示词",
+    "namePlaceholder": "给提示词起个名字",
+    "descriptionPlaceholder": "说明用途或适用场景（可选）",
+    "charCount": "{count} 字"
+  },
+  "picker": {
+    "title": "从提示词库选择",
+    "empty": "提示词库为空，请先到「提示词」页面创建",
+    "pick": "提示词库",
+    "optimize": "AI 优化",
+    "applied": "已应用提示词「{name}」",
+    "optimizedApplied": "已应用优化结果",
+    "optimizeResultTitle": "优化结果预览",
+    "apply": "应用"
+  },
+  "messages": {
+    "nameRequired": "请输入提示词名称",
+    "contentRequired": "提示词内容不能为空",
+    "optimized": "优化完成（{model}）",
+    "deleteConfirm": "确定删除提示词「{name}」吗？",
+    "deleteTitle": "删除提示词"
+  }
+}

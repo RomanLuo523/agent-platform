@@ -1,0 +1,14 @@
+{
+  "product": {
+    "about": "About",
+    "aboutTitle": "About Agent Platform"
+  },
+  "sidebar": {
+    "about": "About Agent Platform",
+    "feedback": "Feedback"
+  },
+  "user": {
+    "currentTenant": "Current tenant: {tenantId}",
+    "defaultDesc": "Agent Platform admin user"
+  }
+}

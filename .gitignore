@@ -1,0 +1,42 @@
+# 根目录 .gitignore（2026-12-01 git init 时创建）
+# 各子项目自有 .gitignore 继续生效；这里兜底构建产物、依赖与本地状态
+
+# 依赖与构建产物
+node_modules/
+target/
+dist/
+build/
+*.class
+
+# 前端工具链状态
+.turbo/
+.cache/
+.eslintcache
+*.tsbuildinfo
+
+# IDE 与系统
+.idea/
+.vscode/
+.DS_Store
+
+# 运行日志与本地数据
+*.log
+logs/
+data/
+
+# 本地密钥与凭据（禁止入库）
+*.key
+*.pem
+.env
+.env.local
+.env.*.local
+
+# SDD 工作区（计划台账，会话产物）
+.superpowers/
+
+# CodeGraph 索引
+.codegraph/
+
+# 静态字段加密密钥（自动生成，绝不入库）
+.agent-platform-secret.key
+*.key

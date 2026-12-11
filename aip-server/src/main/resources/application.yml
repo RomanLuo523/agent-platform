@@ -1,0 +1,91 @@
+spring:
+  application:
+    name: agent-platform
+
+  data:
+    redis:
+      # Sa-Token 登录态存储（docs/docker/redis 启动）
+      host: localhost
+      port: 6379
+      # 登录态 7 天过期，由 Sa-Token 写入时自动带上 TTL
+      timeout: 3s
+
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 100MB
+
+  autoconfigure:
+    exclude:
+      - org.springframework.ai.autoconfigure.openai.OpenAiAutoConfiguration
+      - org.springframework.ai.autoconfigure.ollama.OllamaAutoConfiguration
+      - org.springframework.ai.autoconfigure.zhipuai.ZhiPuAiAutoConfiguration
+      - org.springframework.ai.autoconfigure.vectorstore.pgvector.PgVectorStoreAutoConfiguration
+
+  datasource:
+    mysql:
+      url: jdbc:mysql://localhost:3306/agent-platform?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+      driver-class-name: com.mysql.cj.jdbc.Driver
+      username: root
+      password: 123456
+
+  ai:
+    dashscope:
+      api-key: ${AI_DASHSCOPE_API_KEY:}
+
+
+sa-token:
+  # 会话 30 天超时；48 小时无操作强制失效（安全与体验平衡）
+  timeout: 2592000
+  active-timeout: 172800
+  is-concurrent: true
+  is-share: false
+  token-style: uuid
+
+agent-platform:
+  memory:
+    # 会话长期记忆（系统级）：语义召回所用向量库与嵌入模型；不配置则降级 MySQL 关键词召回
+    vector-store-id: vs_memory_default
+    embedding-model-id: c0431805b2d70d709ccd440dec2f74c0
+  knowledge:
+    # 图片知识库描述/OCR 模型（系统级，默认 GLM-OCR 预置模型；可换任意多模态模型 ID）
+    ocr-model-id: model_glm_ocr
+  asr:
+    # 语音转文字（音频/视频知识库解析用，OpenAI 兼容 audio/transcriptions 协议）
+    # 部署 Xinference whisper 或厂商兼容网关后填 url；留空 = 音频/视频解析禁用并给出指引
+    url: ''
+    model: whisper-large-v3
+    key: 
+  storage:
+    type: s3
+    s3:
+      end-point: http://localhost:9000
+      access-key: minioadmin
+      secret-key: minioadmin
+      bucket-name: agent-platform
+      region: us-east-1
+      auto-create-bucket: true
+      path-style-access-enabled: true
+      public-base-url: http://localhost:9000
+  auth:
+    super-admin-username: admin
+    # 静态字段加密密钥（32 字节 Base64 AES）；留空则自动生成并落盘 .agent-platform-secret.key
+    data-key: ${AIP_SECURITY_DATA_KEY:}
+    local-users:
+      - user-id: admin
+        username: admin
+        # BCrypt(123456)——本地兜底账户密码一律哈希存储，禁止明文
+        password: $2a$10$m8i7/WazyfycMz9ELicmK.3aBJg2O6HUFNEAS7f1PUmtEP8hI1kSa
+        display-name: Agent Platform 管理员
+        tenant-id: default
+        roles:
+          - ADMIN
+        permissions:
+          - auth:login
+          - auth:logout
+          - auth:me
+
+logging:
+  level:
+    cn.aip: DEBUG
+    org.flowable: INFO

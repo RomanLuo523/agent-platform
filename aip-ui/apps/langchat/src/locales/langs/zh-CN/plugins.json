@@ -1,0 +1,57 @@
+{
+  "list": {
+    "title": "插件",
+    "description": "一组 HTTP API 工具，供画布插件节点执行",
+    "searchPlaceholder": "搜索插件",
+    "create": "新建插件",
+    "import": "导入 OpenAPI",
+    "empty": "还没有插件，点击右上角创建或导入",
+    "toolCount": "{count} 个工具"
+  },
+  "form": {
+    "name": "插件名称",
+    "description": "描述",
+    "toolsJson": "工具列表 JSON",
+    "openApiJson": "OpenAPI 3.0 JSON",
+    "createTitle": "新建插件",
+    "editTitle": "编辑插件",
+    "iconUrl": "插件图标 URL",
+    "icon": "插件图标",
+    "tools": "API 工具（{count}）",
+    "addTool": "添加 API",
+    "urlPlaceholder": "API 完整地址，如 https://api.example.com/v1/weather",
+    "toolName": "工具名称（英文标识）",
+    "toolDesc": "工具描述",
+    "headers": "请求头",
+    "headerKey": "Header 名",
+    "headerValue": "值",
+    "params": "输入参数",
+    "addRow": "添加",
+    "paramName": "参数名",
+    "paramDesc": "说明",
+    "paramIn": "位置",
+    "paramType": "类型",
+    "paramRequired": "必填"
+  },
+  "messages": {
+    "nameRequired": "请输入插件名称",
+    "toolsJsonInvalid": "工具列表 JSON 格式不正确",
+    "openApiInvalid": "OpenAPI JSON 格式不正确",
+    "imported": "导入成功",
+    "deleteConfirm": "确定删除插件「{name}」吗？",
+    "deleteTitle": "删除插件",
+    "toolIncomplete": "每个 API 工具都需要填写工具名称与请求地址"
+  },
+  "detail": {
+    "title": "插件详情",
+    "tools": "工具列表（{count}）",
+    "noTools": "暂无工具，可通过编辑添加或重新导入"
+  },
+  "actions": {
+    "usage": "被引用处"
+  },
+  "usage": {
+    "workflows": "引用此插件的工作流",
+    "none": "未被引用"
+  }
+}

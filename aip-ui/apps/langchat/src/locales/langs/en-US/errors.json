@@ -1,0 +1,12 @@
+{
+  "unknown": "Unknown error",
+  "tenantQuotaExceeded": "Tenant quota exhausted. Contact your admin or upgrade the quota",
+  "modelCallFailed": "Model call failed. Check the model configuration or balance",
+  "channelFailed": "Channel call failed. Check the channel configuration",
+  "authFailed": "Authentication failed. Please sign in again",
+  "serverError": "Server error. Please try again later",
+  "action": {
+    "goModels": "Go to models",
+    "goChannels": "Go to channels"
+  }
+}

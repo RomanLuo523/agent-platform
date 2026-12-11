@@ -1,0 +1,22 @@
+{
+  "list": {
+    "title": "Tenants",
+    "description": "Multi-tenant isolation: login format username@tenant",
+    "searchPlaceholder": "Search tenants",
+    "create": "Create tenant",
+    "empty": "No tenants"
+  },
+  "form": {
+    "tenantId": "Tenant ID",
+    "name": "Name",
+    "remark": "Remark",
+    "idPlaceholder": "e.g. acme.com",
+    "createTitle": "Create tenant",
+    "editTitle": "Edit tenant"
+  },
+  "messages": {
+    "required": "Tenant ID and name are required",
+    "deleteConfirm": "Delete tenant {id}?",
+    "deleteTitle": "Delete tenant"
+  }
+}

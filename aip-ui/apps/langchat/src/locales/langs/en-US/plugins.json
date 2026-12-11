@@ -1,0 +1,57 @@
+{
+  "list": {
+    "title": "Plugins",
+    "description": "HTTP API tool groups executed by canvas plugin nodes",
+    "searchPlaceholder": "Search plugins",
+    "create": "Create plugin",
+    "import": "Import OpenAPI",
+    "empty": "No plugins yet; create or import one from the top right",
+    "toolCount": "{count} tools"
+  },
+  "form": {
+    "name": "Plugin name",
+    "description": "Description",
+    "toolsJson": "Tools JSON",
+    "openApiJson": "OpenAPI 3.0 JSON",
+    "createTitle": "Create plugin",
+    "editTitle": "Edit plugin",
+    "iconUrl": "Icon URL",
+    "icon": "Icon",
+    "tools": "API tools ({count})",
+    "addTool": "Add API",
+    "urlPlaceholder": "Full API URL, e.g. https://api.example.com/v1/weather",
+    "toolName": "Tool name (identifier)",
+    "toolDesc": "Tool description",
+    "headers": "Headers",
+    "headerKey": "Header",
+    "headerValue": "Value",
+    "params": "Input params",
+    "addRow": "Add",
+    "paramName": "Name",
+    "paramDesc": "Description",
+    "paramIn": "In",
+    "paramType": "Type",
+    "paramRequired": "Required"
+  },
+  "messages": {
+    "nameRequired": "Plugin name is required",
+    "toolsJsonInvalid": "Tools JSON is invalid",
+    "openApiInvalid": "OpenAPI JSON is invalid",
+    "imported": "Imported",
+    "deleteConfirm": "Delete plugin \"{name}\"?",
+    "deleteTitle": "Delete plugin",
+    "toolIncomplete": "Every API tool needs a name and URL"
+  },
+  "detail": {
+    "title": "Plugin detail",
+    "tools": "Tools ({count})",
+    "noTools": "No tools yet; add via edit or re-import"
+  },
+  "actions": {
+    "usage": "Used by"
+  },
+  "usage": {
+    "workflows": "Workflows using this plugin",
+    "none": "Not referenced"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@vben/oxfmt-config",
+  "version": "5.7.0",
+  "private": true,
+  "repository": {
+    "directory": "internal/lint-configs/oxfmt-config"
+  },
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "stub": "pnpm exec tsdown"
+  },
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.mjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "dependencies": {
+    "oxfmt": "catalog:"
+  }
+}

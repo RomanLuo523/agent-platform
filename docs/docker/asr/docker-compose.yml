@@ -1,0 +1,19 @@
+# ASR 语音转文字服务（Xinference whisper，音频/视频知识库解析依赖）
+# 启动：docker compose -f docs/docker/asr/docker-compose.yml up -d
+# 模型加载：控制台 http://localhost:9997 → Launch Model → whisper-small（CPU）或 large-v3（GPU）
+# 平台配置（application.yml）：
+#   agent-platform:
+#     asr:
+#       url: http://localhost:9997/v1
+#       model: whisper-small
+services:
+  asr:
+    image: xprobe/xinference:latest-cpu
+    container_name: agent-platform-asr
+    ports:
+      - "9997:9997"
+    volumes:
+      - asr-models:/root/.xinference
+    restart: unless-stopped
+volumes:
+  asr-models:

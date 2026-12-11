@@ -1,0 +1,14 @@
+{
+  "product": {
+    "about": "关于",
+    "aboutTitle": "关于 Agent Platform"
+  },
+  "sidebar": {
+    "about": "关于 Agent Platform",
+    "feedback": "问题反馈"
+  },
+  "user": {
+    "currentTenant": "当前租户：{tenantId}",
+    "defaultDesc": "Agent Platform 控制台用户"
+  }
+}

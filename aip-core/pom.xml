@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>cn.aip</groupId>
+        <artifactId>agent-platform</artifactId>
+        <version>0.1.0-SNAPSHOT</version>
+        <relativePath>..</relativePath>
+    </parent>
+    <artifactId>aip-core</artifactId>
+    <dependencies>
+        <dependency>
+            <groupId>cn.aip</groupId>
+            <artifactId>aip-agent-core</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>cn.aip</groupId>
+            <artifactId>aip-aigc-biz</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>cn.aip</groupId>
+            <artifactId>aip-common-core</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>cn.aip</groupId>
+            <artifactId>aip-common-ai</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>cn.aip</groupId>
+            <artifactId>aip-common-oss</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <!--
+          Spring AI 统一到 1.1.2：与 spring-ai-alibaba 1.1.2.1 要求一致。
+          不使用 M5 的 starter（会带入 spring-ai-core:1.0.0-M5，与 1.1.2 的
+          ChatResponse/Usage/ToolCallback 定义冲突导致 NoSuchMethodError）；
+          模型实例全部由 SpringAiModelFactory 按数据库配置动态创建，无需自动配置。
+
+          升级说明：spring-ai-alibaba 2.1.0.1 要求 Spring AI 2.1.0，而
+          Spring AI 2.x 构建在 Spring Framework 7.1 / Boot 4 之上——升级
+          意味着全平台 Boot 4 迁移（Flowable/Sa-Token/MyBatis-Plus 需同步评估），
+          已作为独立迁移项评估，暂缓。
+        -->
+        <dependency>
+            <groupId>org.springframework.ai</groupId>
+            <artifactId>spring-ai-openai</artifactId>
+            <version>2.1.0</version>
+        </dependency>
+        <!-- Spring AI 2.x 的 OpenAI 模块基于官方 openai-java SDK，具体 OkHttp 客户端在此引入 -->
+        <dependency>
+            <groupId>com.openai</groupId>
+            <artifactId>openai-java-client-okhttp</artifactId>
+            <version>4.101.0</version>
+        </dependency>
+        <!-- 文档解析直接使用 tika-core + tika-parsers-standard-package，不引入 spring-ai-tika-document-reader（其内置 Tika 2.9.x 与 4.0.0 冲突） -->
+        <!-- Spring AI MCP 客户端：按数据库配置动态创建 MCP 连接并暴露为 ToolCallback -->
+        <dependency>
+            <groupId>org.springframework.ai</groupId>
+            <artifactId>spring-ai-mcp</artifactId>
+            <version>2.1.0</version>
+        </dependency>
+        <!-- 覆盖 alibaba 传递进来的 spring-ai-retry:1.0.0-M5（其会带入 spring-ai-core:M5 造成类冲突） -->
+        <dependency>
+            <groupId>org.springframework.ai</groupId>
+            <artifactId>spring-ai-retry</artifactId>
+            <version>2.1.0</version>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.ai</groupId>
+            <artifactId>spring-ai-pgvector-store</artifactId>
+            <version>2.1.0</version>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-webflux</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <optional>true</optional>
+        </dependency>
+        <dependency>
+            <groupId>cn.aip</groupId>
+            <artifactId>aip-datasource</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>cn.aip</groupId>
+            <artifactId>aip-monitor</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>cn.aip</groupId>
+            <artifactId>aip-common-auth</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-all</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-redis</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>5.2.5</version>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-jdbc</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>ai.docling</groupId>
+            <artifactId>docling-serve-client</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.tika</groupId>
+            <artifactId>tika-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.tika</groupId>
+            <artifactId>tika-parsers-standard-package</artifactId>
+            <type>pom</type>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.slf4j</groupId>
+                    <artifactId>slf4j-reload4j</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.pdfbox</groupId>
+            <artifactId>pdfbox</artifactId>
+        </dependency>
+        </dependencies>
+</project>

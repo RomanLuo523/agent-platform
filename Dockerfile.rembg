@@ -1,0 +1,6 @@
+# rembg 智能抠图服务（K8s Deployment 用；python 基础镜像多架构，arm64/amd64 通用）
+# 首次抠图会自动下载 U2Net 模型（~170MB）——建议挂载卷缓存：-v /data/models:/root/.u2net
+FROM python:3.11-slim
+RUN pip install --no-cache-dir "rembg[cpu]" onnxruntime
+EXPOSE 7000
+CMD ["rembg", "s", "-h", "0.0.0.0:7000"]

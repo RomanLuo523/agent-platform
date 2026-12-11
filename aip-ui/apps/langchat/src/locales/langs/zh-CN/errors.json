@@ -1,0 +1,12 @@
+{
+  "unknown": "未知错误",
+  "tenantQuotaExceeded": "租户配额已用尽，请联系管理员或升级配额",
+  "modelCallFailed": "模型调用失败，请检查模型配置或余额",
+  "channelFailed": "渠道调用失败，请检查渠道配置",
+  "authFailed": "认证失败，请重新登录",
+  "serverError": "服务器开小差了，请稍后重试",
+  "action": {
+    "goModels": "前往模型管理",
+    "goChannels": "前往渠道配置"
+  }
+}

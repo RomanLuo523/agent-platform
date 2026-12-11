@@ -1,0 +1,22 @@
+{
+  "list": {
+    "title": "租户管理",
+    "description": "多租户隔离：登录名格式 username@租户",
+    "searchPlaceholder": "搜索租户",
+    "create": "新建租户",
+    "empty": "暂无租户"
+  },
+  "form": {
+    "tenantId": "租户标识",
+    "name": "租户名称",
+    "remark": "备注",
+    "idPlaceholder": "如 acme.com",
+    "createTitle": "新建租户",
+    "editTitle": "编辑租户"
+  },
+  "messages": {
+    "required": "租户标识与名称必填",
+    "deleteConfirm": "确定删除租户 {id} 吗？",
+    "deleteTitle": "删除租户"
+  }
+}

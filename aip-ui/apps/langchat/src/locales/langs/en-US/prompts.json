@@ -1,0 +1,38 @@
+{
+  "list": {
+    "title": "Prompts",
+    "description": "Prompt library: pick in any prompt input, or refine with AI",
+    "searchPlaceholder": "Search prompts",
+    "create": "Create prompt",
+    "empty": "No prompts yet; create one from the top right"
+  },
+  "form": {
+    "name": "Name",
+    "description": "Description",
+    "content": "Prompt content",
+    "contentPlaceholder": "Write a prompt, or click \"AI refine\" to improve it",
+    "optimize": "AI refine",
+    "createTitle": "Create prompt",
+    "editTitle": "Edit prompt",
+    "namePlaceholder": "Name this prompt",
+    "descriptionPlaceholder": "What it is for (optional)",
+    "charCount": "{count} chars"
+  },
+  "picker": {
+    "title": "Pick from prompt library",
+    "empty": "Library is empty; create prompts first",
+    "pick": "Library",
+    "optimize": "AI refine",
+    "applied": "Applied \"{name}\"",
+    "optimizedApplied": "Optimized prompt applied",
+    "optimizeResultTitle": "Optimized result",
+    "apply": "Apply"
+  },
+  "messages": {
+    "nameRequired": "Prompt name is required",
+    "contentRequired": "Prompt content is required",
+    "optimized": "Refined ({model})",
+    "deleteConfirm": "Delete prompt \"{name}\"?",
+    "deleteTitle": "Delete prompt"
+  }
+}

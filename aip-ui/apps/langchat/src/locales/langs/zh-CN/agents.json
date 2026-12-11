@@ -1,0 +1,417 @@
+{
+  "title": {
+    "create": "新建智能体",
+    "edit": "编辑智能体",
+    "builderNew": "新建 Agent 应用",
+    "builderDetail": "Agent 应用详情"
+  },
+  "actions": {
+    "create": "新建智能体",
+    "refreshList": "刷新列表",
+    "saveAndPublish": "保存 / 发布",
+    "saveDraft": "保存草稿",
+    "publish": "发布应用",
+    "unpublish": "取消发布",
+    "maximize": "全屏",
+    "restore": "还原"
+  },
+  "status": {
+    "draft": "草稿",
+    "published": "已发布",
+    "disabled": "停用"
+  },
+  "memory": {
+    "window": "窗口记忆",
+    "summary": "摘要记忆",
+    "longTerm": "长期记忆"
+  },
+  "scope": {
+    "general": "通用",
+    "production": "生产",
+    "testing": "测试",
+    "internal": "内部",
+    "external": "外部",
+    "core": "核心"
+  },
+  "form": {
+    "name": "智能体名称",
+    "appIcon": "应用图标",
+    "status": "状态",
+    "reasoningModel": "推理模型",
+    "description": "描述",
+    "descriptionPlaceholder": "请输入智能体描述",
+    "appName": "应用名称",
+    "appNamePlaceholder": "请输入应用名称",
+    "appDescription": "应用描述",
+    "appDescriptionPlaceholder": "请输入应用描述",
+    "selectModel": "选择模型"
+  },
+  "card": {
+    "unnamed": "未命名智能体"
+  },
+  "list": {
+    "searchPlaceholder": "按智能体名称、状态搜索",
+    "baseConfigTitle": "应用基础配置",
+    "title": "智能体"
+  },
+  "sort": {
+    "name": "名称",
+    "updatedAt": "更新时间",
+    "status": "状态"
+  },
+  "view": {
+    "card": "卡片视图",
+    "table": "表格视图"
+  },
+  "table": {
+    "name": "名称",
+    "updatedAt": "更新时间"
+  },
+  "batch": {
+    "selected": "已选 {count} 个",
+    "publish": "批量发布",
+    "unpublish": "批量下架",
+    "delete": "批量删除",
+    "deleteConfirm": "已选 {count} 个智能体，删除后不可恢复，确认删除吗？"
+  },
+  "quickActions": {
+    "title": "智能体操作"
+  },
+  "messages": {
+    "created": "智能体已创建",
+    "updated": "智能体已更新",
+    "deleted": "智能体已删除",
+    "baseConfigUpdated": "基础配置已更新",
+    "deleteTitle": "删除智能体"
+  },
+  "builder": {
+    "tabs": {
+      "config": "配置页",
+      "apiKeys": "API 接入",
+      "logs": "消息日志",
+      "stats": "统计报表"
+    },
+    "knowledgeCard": {
+      "description": "补充 {name} 的业务知识上下文。",
+      "vectorModel": "向量模型 {name}",
+      "docsCount": "文档 {count}",
+      "topK": "TopK {count}",
+      "untitled": "未命名知识库"
+    },
+    "skillCard": {
+      "descriptionFallback": "该技能暂未填写描述。",
+      "version": "版本 {version}",
+      "filesCount": "文件数 {count}",
+      "untitled": "未命名技能"
+    },
+    "mcpCard": {
+      "descriptionFallback": "该 MCP 服务暂无描述信息。",
+      "untitled": "未命名 MCP 服务",
+      "protocol": "协议 {value}"
+    },
+    "authorized": "已授权",
+    "pendingAuthorized": "待授权",
+    "messages": {
+      "created": "Agent 应用已创建",
+      "saved": "Agent 应用已保存",
+      "saveBeforeDebug": "请先保存当前 Agent，再进行聊天调试",
+      "chatRequestFailed": "聊天请求失败",
+      "generationFailed": "对话生成失败",
+      "chatTimeout": "对话超时，请稍后重试"
+    },
+    "runtime": {
+      "callingSkill": "正在调用技能 {name}",
+      "callingSkillGeneric": "正在调用技能",
+      "skillFailed": "技能执行失败"
+    },
+    "loadingDetail": "正在加载 Agent 应用详情...",
+    "details": "更多详情"
+  },
+  "configPanel": {
+    "modelInfo": "模型信息配置",
+    "knowledge": {
+      "title": "知识库关联",
+      "add": "添加知识库",
+      "selectTitle": "选择知识库",
+      "placeholder": "请选择关联知识库",
+      "recall": "知识召回",
+      "recallHint": "关闭后对话不再检索知识库内容"
+    },
+    "skills": {
+      "title": "技能关联",
+      "add": "添加技能",
+      "selectTitle": "选择技能",
+      "placeholder": "请选择关联技能"
+    },
+    "mcp": {
+      "title": "MCP 关联",
+      "add": "添加 MCP 服务",
+      "selectTitle": "选择 MCP 服务",
+      "placeholder": "请选择关联 MCP 服务"
+    },
+    "variables": {
+      "title": "上下文变量",
+      "add": "添加变量",
+      "hint": "定义会话级变量，对话时注入提示词上下文",
+      "namePlaceholder": "变量名（如 city）",
+      "descriptionPlaceholder": "变量说明",
+      "defaultPlaceholder": "默认值（可选）"
+    },
+    "datasource": {
+      "title": "数据库",
+      "add": "添加数据源",
+      "selectTitle": "选择数据源",
+      "placeholder": "请选择挂载的数据源"
+    },
+    "historyRound": "携带上下文轮数",
+    "historyRoundHint": "对话时携带的历史消息条数（1-100，默认 20）",
+    "workflow": {
+      "title": "工作流挂载",
+      "hint": "绑定后，智能体可在对话中调用这些工作流（多选）"
+    }
+  },
+  "configView": {
+    "appConfig": "应用配置",
+    "promptGroup": "提示词与欢迎语配置",
+    "systemPrompt": "系统提示词",
+    "systemPromptPlaceholder": "请输入系统提示词",
+    "welcome": "欢迎语",
+    "welcomePlaceholder": "当聊天为空时展示的欢迎语",
+    "autoSuggest": "自动建议",
+    "autoSuggestHint": "开启后，每次 AI 回复后会显示推荐追问卡片",
+    "defaultSuggestions": "默认建议问题",
+    "suggestionPlaceholder": "建议问题 {index}",
+    "welcomeFallback": "欢迎使用当前应用，先从一个问题开始。",
+    "suggestionDefaults": {
+      "first": "介绍这个应用能做什么",
+      "second": "给我一个快速上手示例",
+      "third": "推荐下一步操作"
+    },
+    "chatDebug": "聊天调试",
+    "debugPlaceholder": "输入调试消息并回车发送",
+    "personaTitle": "人设与回复逻辑"
+  },
+  "opening": {
+    "moveUp": "上移",
+    "moveDown": "下移",
+    "enableToggle": "启用该问题",
+    "showAll": "全部显示",
+    "showAllHint": "关闭后，开场白仅展示前 3 条启用的预置问题"
+  },
+  "header": {
+    "untitled": "未命名应用",
+    "updatedAt": "更新时间 {time}",
+    "modelLabel": "模型 {model}",
+    "createdBy": "创建人",
+    "createdAt": "创建时间",
+    "lastModified": "最后修改",
+    "modifiedBy": "修改人",
+    "draftAutoSaved": "草稿已自动保存于 {time}"
+  },
+  "apiKey": {
+    "title": "API 接入",
+    "description": "为当前 Agent 创建可撤销的访问凭证，通过标准接口接入外部系统，并查看每个密钥的调用状态。",
+    "createButton": "新建 API Key",
+    "createTitle": "创建 API Key",
+    "saveFirstTitle": "先保存 Agent，再配置 API 接入",
+    "saveFirstDescription": "保存后即可创建密钥并开始对外提供服务。",
+    "guideTitle": "接入说明",
+    "guideDescription": "使用标准 OpenAI Chat Completions 协议",
+    "endpointTitle": "OpenAI 兼容接口",
+    "copyExample": "复制调用示例",
+    "exampleCopied": "调用示例已复制",
+    "exampleContent": "你好",
+    "quickStart": "快速开始",
+    "steps": {
+      "first": "创建一个 API Key，并为它填写清晰的用途名称。",
+      "second": "将密钥放入服务端环境变量，不要写入前端代码或公开仓库。",
+      "thirdBefore": "请求地址使用上方路径，认证头携带",
+      "thirdAfter": "密钥。"
+    },
+    "authHeader": "Authorization: Bearer <密钥>",
+    "keysTitle": "访问密钥",
+    "keysDescription": "密钥只用于调用当前 Agent，可随时停用或删除。",
+    "count": "{count} 个密钥",
+    "loading": "正在加载密钥列表...",
+    "empty": "还没有创建 API Key",
+    "createFirst": "创建第一个密钥",
+    "unnamed": "未命名密钥",
+    "logTitleFallback": "API Key",
+    "logTitle": "调用日志 · {name}",
+    "copyKey": "复制完整密钥",
+    "keyCopied": "API Key 已复制",
+    "logs": "调用日志",
+    "enabledLabel": "启用",
+    "deleteKey": "删除密钥",
+    "deleteTitle": "删除 API Key",
+    "stats": {
+      "calls": "调用次数",
+      "inputTokens": "输入 Tokens",
+      "outputTokens": "输出 Tokens",
+      "lastCall": "最后调用"
+    },
+    "modal": {
+      "title": "为当前 Agent 创建访问凭证",
+      "description": "名称用于团队内部识别，创建后可在列表中单独停用、删除和查看调用日志。",
+      "name": "密钥名称",
+      "namePlaceholder": "例如：客服系统对接",
+      "remark": "备注",
+      "remarkPlaceholder": "记录使用场景、负责人或环境，例如：生产环境 · 客服系统",
+      "warningBefore": "创建后请立即保存完整密钥。外部系统使用",
+      "warningAfter": "调用接口，系统不会在列表中再次展示完整内容。"
+    },
+    "messages": {
+      "created": "API Key 已创建",
+      "deleted": "API Key 已删除",
+      "copyFailed": "复制失败，请手动复制",
+      "nameRequired": "请填写密钥名称",
+      "deleteConfirmContent": "删除后使用该密钥的外部调用将立即失效，确认删除「{name}」吗？"
+    },
+    "logsLoading": "正在加载调用日志...",
+    "logsEmpty": "当前密钥还没有调用记录。"
+  },
+  "messageLog": {
+    "title": "消息日志",
+    "description": "全量展示消息明细，点击操作列查看消息链路详情。",
+    "searchPlaceholder": "搜索内容 / 模型 / 会话",
+    "roleAll": "全部角色",
+    "roleUser": "用户",
+    "roleAssistant": "助手",
+    "roleSystem": "系统",
+    "roleTool": "工具",
+    "untitledTool": "未命名工具",
+    "untitledConversation": "未命名会话",
+    "untitledSegment": "未命名片段",
+    "detailTitle": "链路详情",
+    "columns": {
+      "conversation": "会话",
+      "role": "角色",
+      "content": "消息内容",
+      "duration": "耗时(ms)",
+      "time": "时间"
+    },
+    "timeLabel": "时间 {time}",
+    "noEvents": "当前消息还没有事件数据"
+  },
+  "messageStats": {
+    "title": "消息统计报表",
+    "totalMessages": "消息 {count}",
+    "totalInputTokens": "输入Token {count}",
+    "totalOutputTokens": "输出Token {count}",
+    "refresh": "刷新统计",
+    "messageTrend": "消息趋势",
+    "roleDistribution": "角色分布",
+    "tokenTrend": "Token 消耗趋势",
+    "inputTokens": "输入Token",
+    "outputTokens": "输出Token"
+  },
+  "runtimePanel": {
+    "title": "运行时概览",
+    "description": "查看当前智能体模型、知识库、技能与提示词摘要。",
+    "buildDebug": "构建调试",
+    "currentAgent": "当前智能体",
+    "agentPlaceholder": "请选择智能体",
+    "unnamed": "未命名智能体",
+    "modelConfig": "模型配置",
+    "reasoningModel": "推理模型",
+    "boundKnowledge": "绑定知识库",
+    "knowledgeEmpty": "当前未配置知识库",
+    "boundSkills": "绑定技能",
+    "skillsEmpty": "当前未配置技能",
+    "systemPrompt": "系统提示词",
+    "systemPromptEmpty": "当前未配置系统提示词。",
+    "paramsOverride": "参数覆盖 JSON",
+    "paramsEmpty": "当前未配置模型参数覆盖。",
+    "empty": "当前还没有智能体数据。"
+  },
+  "publish": {
+    "title": "发布智能体",
+    "hint": "勾选渠道并保存配置后发布；渠道消息回调将在后续版本接通。",
+    "channels": {
+      "API": {
+        "name": "API 接入",
+        "desc": "OpenAI 兼容端点，密钥在「API 接入」页创建"
+      },
+      "FEISHU": {
+        "name": "飞书",
+        "desc": "企业自建应用"
+      },
+      "WECOM": {
+        "name": "企业微信应用",
+        "desc": "企业微信自建应用"
+      },
+      "WECHAT_MP": {
+        "name": "微信公众号",
+        "desc": "服务号/订阅号"
+      },
+      "WECHAT_MINI": {
+        "name": "微信小程序",
+        "desc": "小程序客服消息"
+      },
+      "WECHAT_KF": {
+        "name": "微信客服",
+        "desc": "微信客服（企业微信托管）"
+      }
+    },
+    "endpoint": "调用端点",
+    "config": "渠道配置",
+    "editConfig": "配置",
+    "saveConfig": "保存配置",
+    "verify": "校验",
+    "verifyOk": "校验通过",
+    "status": {
+      "PENDING": "待绑定",
+      "BOUND": "已绑定",
+      "ERROR": "异常"
+    },
+    "fields": {
+      "appId": "App ID",
+      "appSecret": "App Secret",
+      "corpId": "企业 ID（CorpID）",
+      "agentId": "应用 AgentId",
+      "corpSecret": "应用 Secret"
+    },
+    "publishNow": "发布",
+    "saveFirst": "请先保存智能体后再发布"
+  },
+  "multiAgent": {
+    "title": "多 Agent 协作",
+    "hint": "勾选协作 Agent，对话中可把问题转交给它们（以各自人设回答）",
+    "placeholder": "选择协作 Agent"
+  },
+  "mode": {
+    "title": "模式选择",
+    "autonomousTitle": "单 Agent（自主规划模式）",
+    "autonomousDesc": "用户与大模型对话，由大模型自主思考决策，适用于较为简单的业务逻辑",
+    "chatflowTitle": "单 Agent（对话流模式）",
+    "chatflowDesc": "严格按对话流编排的流程执行，支持保留多轮历史对话记录，适用于结构化或有明确流程的任务",
+    "multiTitle": "多 Agents",
+    "multiDesc": "在一个智能体中设置多个 Agent，以处理复杂的逻辑",
+    "chatflowBind": "绑定对话流（已发布）",
+    "chatflowPlaceholder": "选择已发布的对话流工作流",
+    "chatflowConfigTitle": "对话流配置",
+    "chatflowConfigHint": "每次对话都会调用该对话流，用户“本轮对话输入”会作为对话流的输入参数传入",
+    "chatflowUnpublishedHint": "当前绑定的对话流未发布，发布后才能正式对话",
+    "chatflowGoPublish": "去发布",
+    "chatflowTryHint": "右侧预览栏即试运行：发送消息即按此对话流执行"
+  },
+  "modelAdvanced": {
+    "title": "模型高级参数",
+    "repetition": "重复惩罚",
+    "repetitionHint": "0-2，越高越抑制重复内容",
+    "maxReply": "最大回复长度",
+    "maxReplyHint": "单次回复的 Token 上限",
+    "maxReasoning": "最大推理长度",
+    "maxReasoningHint": "深度思考过程的 Token 上限",
+    "deepThinking": "深度思考",
+    "deepThinkingHint": "开启后模型先推理再回答",
+    "effortLow": "轻量",
+    "effortMedium": "均衡",
+    "effortHigh": "深度",
+    "lowLatency": "低延迟模式",
+    "injectTime": "注入当前时间",
+    "injectTimeHint": "在系统提示词开头注入当前时间",
+    "spLeakGuard": "防提示词泄露",
+    "spLeakGuardHint": "禁止模型逐字泄露系统提示词"
+  }
+}
